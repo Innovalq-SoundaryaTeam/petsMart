@@ -236,7 +236,7 @@
       price: '$850',
       type: 'dog',
       image: '../assets/images/gallery/golden-retriever-portrait.webp',
-      thumbs: ['../assets/images/gallery/golden-retriever-portrait.webp', '../assets/images/gallery/puppy-playing-ball-premium.webp', '../assets/images/hero/hero-banner.webp', '../assets/images/gallery/beagle-puppy-portrait.webp'],
+      thumbs: ['../assets/images/gallery/golden-retriever-portrait.webp', '../assets/images/hero/hero-banner.webp', '../assets/images/gallery/beagle-puppy-portrait.webp'],
       about: 'Max is a playful and affectionate Golden Retriever puppy raised in a loving home environment. He is socialised with children and other dogs, crate-trained, and ready to join his forever family.',
       personality: 'Curious, gentle, and eager to please. Max loves fetch, belly rubs, and nap time in sunny spots.',
       care: 'Golden Retrievers need daily exercise and regular brushing. Feed a premium puppy food three times daily until six months old.'
