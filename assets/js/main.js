@@ -316,7 +316,7 @@
       price: '$720',
       type: 'dog',
       image: '../assets/images/gallery/beagle-puppy-portrait.webp',
-      thumbs: ['../assets/images/gallery/beagle-puppy-portrait.webp', '../assets/images/gallery/golden-retriever-portrait.webp', '../assets/images/gallery/puppy-playing-ball-premium.webp', '../assets/images/products/adjustable-dog-leash-premium.webp'],
+      thumbs: ['../assets/images/gallery/beagle-puppy-portrait.webp', '../assets/images/gallery/golden-retriever-portrait.webp', '../assets/images/products/adjustable-dog-leash-premium.webp'],
       about: 'Buddy is a cheerful Beagle puppy who loves sniffing games, toys, and being part of family activity.',
       personality: 'Friendly, food-motivated, and adventurous.',
       care: 'Beagles need daily walks, scent games, positive training, and secure outdoor spaces.'
@@ -429,7 +429,7 @@
       badgeClass: 'badge-dog',
       price: '$49.99',
       image: '../assets/images/products/Premium Dry Dog Food.jpg',
-      thumbs: ['../assets/images/products/Premium Dry Dog Food.jpg', '../assets/images/gallery/puppy-playing-ball-premium.webp', '../assets/images/gallery/golden-retriever-portrait.webp', '../assets/images/products/dog-food-bowl-premium.webp'],
+      thumbs: ['../assets/images/products/Premium Dry Dog Food.jpg', '../assets/images/gallery/golden-retriever-portrait.webp', '../assets/images/products/dog-food-bowl-premium.webp'],
       description: ['Complete dry dog food with quality protein and balanced nutrients for adult dogs.', 'Crunchy kibble supports daily feeding routines and helps keep mealtime simple.'],
       ingredients: 'Chicken meal, rice, poultry fat, vitamins, minerals, omega oils, and probiotics.',
       feeding: 'Feed according to your dog weight and activity level. Always provide fresh water.'
