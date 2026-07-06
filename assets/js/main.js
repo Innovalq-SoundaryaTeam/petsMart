@@ -1359,6 +1359,17 @@
       }
     }
 
+    function applyCategoryFromUrl() {
+      const categoryParam = new URLSearchParams(window.location.search).get('category');
+      if (!categoryParam || !filterSidebar) {
+        return;
+      }
+      const categoryInput = filterSidebar.querySelector('input[name="category"][value="' + categoryParam + '"]');
+      if (categoryInput) {
+        categoryInput.checked = true;
+      }
+    }
+
     if (applyFiltersBtn) {
       applyFiltersBtn.addEventListener('click', applyProductFilters);
     }
@@ -1371,6 +1382,7 @@
 
     applyBrandFromUrl();
     applyPetTypeFromUrl();
+    applyCategoryFromUrl();
     applyProductFilters();
   }
 
