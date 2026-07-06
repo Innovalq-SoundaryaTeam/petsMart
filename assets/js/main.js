@@ -435,16 +435,16 @@
       feeding: 'Feed according to your dog weight and activity level. Always provide fresh water.'
     },
     'cat-treats': {
-      name: 'Organic Cat Treats.jpg.jpg',
-      title: 'Organic Cat Treats.jpg | PetsMart Product Details',
-      meta: 'Organic Cat Treats.jpg in resealable packaging.',
+      name: 'Organic Cat Treats',
+      title: 'Organic Cat Treats - Whiskas | PetsMart Product Details',
+      meta: 'Organic cat treats in resealable packaging.',
       brand: 'Whiskas',
       badge: 'Cats',
       badgeClass: 'badge-cat',
       price: '$12.99',
       image: '../assets/images/products/Organic Cat Treats.jpg',
       thumbs: ['../assets/images/products/Organic Cat Treats.jpg', '../assets/images/gallery/persian-cat-portrait.webp', '../assets/images/gallery/ragdoll-cat-portrait.webp', '../assets/images/products/plush-cat-bed-premium.webp'],
-      description: ['Crunchy Organic Cat Treats.jpg made for reward time and enrichment.', 'The resealable pouch keeps every serving fresh between training sessions.'],
+      description: ['Crunchy organic cat treats made for reward time and enrichment.', 'The resealable pouch keeps every serving fresh between training sessions.'],
       ingredients: 'Chicken, salmon meal, oat flour, catnip, taurine, vitamins, and minerals.',
       feeding: 'Serve as a treat only. Keep treats below 10 percent of daily calories.'
     },
@@ -720,7 +720,7 @@
 
   const PRODUCT_SLUGS = {
     'premium dry dog food': 'dry-dog-food',
-    'Organic Cat Treats.jpg': 'cat-treats',
+    'organic cat treats': 'cat-treats',
     'aquarium starter kit': 'aquarium-kit',
     'premium bird seed mix': 'bird-seed',
     'hay & bedding bundle': 'hay-bedding',
